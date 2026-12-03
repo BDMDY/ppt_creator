@@ -1,12 +1,48 @@
+<p align="center"><img src="docs/readme/banner.svg" alt="Pulso CX" width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-ES2020-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PptxGenJS-PowerPoint-B7472A?logo=microsoftpowerpoint&logoColor=white" alt="PptxGenJS">
+  <img src="https://img.shields.io/badge/SheetJS-Excel-217346?logo=microsoftexcel&logoColor=white" alt="SheetJS">
+  <img src="https://img.shields.io/badge/Electron-portable-47848F?logo=electron&logoColor=white" alt="Electron">
+  <img src="https://img.shields.io/badge/Playwright-e2e-2EAD33?logo=playwright&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/sin%20internet-tus%20datos%20no%20salen-6EE7B7" alt="Sin internet">
+</p>
+
 # Pulso CX
 
 Herramienta para armar la presentación semanal de indicadores de **MDY Customer Experience** (Premium y Full Claro) con el estilo de siempre: portada, resumen ejecutivo con semáforo, láminas por indicador (Origen / Acción / Resultado), headcount, compromisos, casos operativos y cierre.
 
 Desarrollado por **Piero Marcelo Mavila Peña** · Ejecutivo de Operaciones.
 
-Dos formas de usarla (mismo contenido, sin internet ni Claude; los datos no salen de tu computadora):
+## ✨ Bondades
+
+- **De los reportes al PPT en ≈ 15 minutos**: arrastras los Excel de la semana y la herramienta reconoce cada reporte sola.
+- **Cálculos correctos**: semanas ponderadas por volumen (no promedio de porcentajes), NS, TMG, rellamadas y aprovechamiento CT con fecha de corte.
+- **Láminas que ya vienen redactadas**: *Origen* y *Resultado* se escriben desde los datos (desviaciones, tendencias, días críticos, brechas por asesor y franja); tú solo ajustas.
+- **Te prepara para exponer**: acciones sugeridas con un clic y un pitch por escenario (Logro, Alerta, En recuperación…) en esquema Ethos · Pathos · Logos, con preguntas probables.
+- **PowerPoint editable** con gráficos nativos, más un guion de exposición imprimible.
+- **Privado y sin internet**: portable para Windows o un solo `.html`; los datos no salen de tu computadora.
+
+## 📸 Capturas
+
+> Capturas tomadas con **datos de demostración inventados**; no hay información real de clientes ni de asesores.
+
+<p align="center"><img src="docs/readme/cargar_datos.png" alt="Paso 1: arrastrar los reportes de la semana" width="100%"></p>
+
+<p align="center"><img src="docs/readme/registro_manual.png" alt="Paso 2: registro manual de headcount, retención y compromisos" width="100%"></p>
+
+## 🧭 Cómo funciona
+
+<p align="center"><img src="docs/readme/arquitectura.svg" alt="Cómo funciona Pulso CX" width="100%"></p>
+
+## 🚀 Dos formas de usarla
+
+Mismo contenido, sin internet ni Claude; los datos no salen de tu computadora:
 - **Portable para Windows:** `PulsoCX_1.0.0_portable.exe` (se genera con `cd desktop && npm install && npm run portable`). No se instala; guarda los datos en la carpeta `PulsoCX_datos` junto al .exe.
 - **Archivo web:** `dist/PulsoCX.html`, se abre con doble clic en Chrome o Edge.
+
+---
 
 ## Uso semanal (≈ 15 minutos)
 
