@@ -24,6 +24,14 @@ Desarrollado por **Piero Marcelo Mavila Peña** · Ejecutivo de Operaciones.
 - **PowerPoint editable** con gráficos nativos, más un guion de exposición imprimible.
 - **Privado y sin internet**: portable para Windows o un solo `.html`; los datos no salen de tu computadora.
 
+## 📸 Capturas
+
+> Capturas tomadas con **datos de demostración inventados**; no hay información real de clientes ni de asesores.
+
+<p align="center"><img src="docs/readme/cargar_datos.png" alt="Paso 1: arrastrar los reportes de la semana" width="100%"></p>
+
+<p align="center"><img src="docs/readme/registro_manual.png" alt="Paso 2: registro manual de headcount, retención y compromisos" width="100%"></p>
+
 ## 🧭 Cómo funciona
 
 <p align="center"><img src="docs/readme/arquitectura.svg" alt="Cómo funciona Pulso CX" width="100%"></p>
