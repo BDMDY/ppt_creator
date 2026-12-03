@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="338" viewBox="0 0 1200 338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker></defs>
+<rect width="1200" height="338" rx="20" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="203" y="46" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">CARGAR</text>
+<rect x="32" y="108" width="341" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="32" y="122" width="4" height="34" rx="2" fill="#6ee7b7"/>
+<text x="50" y="135" font-size="15" font-weight="700" fill="#0f172a">Reportes Excel</text>
+<text x="50" y="154" font-size="12.5" fill="#64748b">mensual, diario, rellamadas, CT</text>
+<rect x="32" y="184" width="341" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="32" y="198" width="4" height="34" rx="2" fill="#6ee7b7"/>
+<text x="50" y="211" font-size="15" font-weight="700" fill="#0f172a">Registro manual</text>
+<text x="50" y="230" font-size="12.5" fill="#64748b">headcount, retención, compromisos</text>
+<text x="600" y="46" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">PULSO CX</text>
+<rect x="429" y="70" width="341" height="62" rx="12" fill="#047857" stroke="#047857"/>
+<rect x="429" y="84" width="4" height="34" rx="2" fill="#6ee7b7"/>
+<text x="447" y="97" font-size="15" font-weight="700" fill="#ffffff">core.js</text>
+<text x="447" y="116" font-size="12.5" fill="#ffffffcc">semanas ponderadas y semáforo</text>
+<rect x="429" y="146" width="341" height="62" rx="12" fill="#047857" stroke="#047857"/>
+<rect x="429" y="160" width="4" height="34" rx="2" fill="#6ee7b7"/>
+<text x="447" y="173" font-size="15" font-weight="700" fill="#ffffff">Insights</text>
+<text x="447" y="192" font-size="12.5" fill="#ffffffcc">Origen y Resultado redactados</text>
+<rect x="429" y="222" width="341" height="62" rx="12" fill="#047857" stroke="#047857"/>
+<rect x="429" y="236" width="4" height="34" rx="2" fill="#6ee7b7"/>
+<text x="447" y="249" font-size="15" font-weight="700" fill="#ffffff">coach.js</text>
+<text x="447" y="268" font-size="12.5" fill="#ffffffcc">acciones y pitch para exponer</text>
+<text x="997" y="46" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">ENTREGAR</text>
+<rect x="827" y="70" width="341" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="827" y="84" width="4" height="34" rx="2" fill="#6ee7b7"/>
+<text x="845" y="97" font-size="15" font-weight="700" fill="#0f172a">PPT editable</text>
+<text x="845" y="116" font-size="12.5" fill="#64748b">gráficos nativos de PowerPoint</text>
+<rect x="827" y="146" width="341" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="827" y="160" width="4" height="34" rx="2" fill="#6ee7b7"/>
+<text x="845" y="173" font-size="15" font-weight="700" fill="#0f172a">Guion de exposición</text>
+<text x="845" y="192" font-size="12.5" fill="#64748b">HTML imprimible / PDF</text>
+<rect x="827" y="222" width="341" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="827" y="236" width="4" height="34" rx="2" fill="#6ee7b7"/>
+<text x="845" y="249" font-size="15" font-weight="700" fill="#0f172a">Respaldo</text>
+<text x="845" y="268" font-size="12.5" fill="#64748b">los datos no salen de tu PC</text>
+<path d="M379,177 L423,177" stroke="#047857" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<path d="M777,177 L821,177" stroke="#047857" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+</svg>
